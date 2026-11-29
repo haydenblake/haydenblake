@@ -1,23 +1,24 @@
 # Hi, I'm Hayden Blake Wadley
 
-Junior IT & Cybersecurity candidate focused on Windows internals, system troubleshooting, and low-level security analysis.
+Junior IT & Cybersecurity candidate with hands-on PC building, hardware repair, and Windows troubleshooting experience, actively building skills in Windows administration, scripting, and security.
 
 ### Currently Working On
-- Studying for **CompTIA A+** and **CompTIA Security+** certifications
-- Building a local **Windows Server & Linux** home lab to practice network administration and log analysis
-- Writing Python and PowerShell scripts to automate system diagnostics and process inspection
+* Studying for **CompTIA A+** and **CompTIA Security+** certifications
+* Building a local **Windows & Windows Server** home lab to practice system administration, networking, and log analysis
+* Learning scripting and diagnostic workflows (with AI assistance) to automate system checks and speed up Windows troubleshooting
 
 ### Core Focus & Tools
-- **Systems & OS:** Windows Internals, Active Directory, Linux (Ubuntu), Virtualization (Hyper-V / VirtualBox)
-- **Hardware & Diagnostics:** Custom PC builds, hardware fault isolation, driver/firmware troubleshooting
-- **Security & Analysis:** Process & memory inspection, network traffic basics, AI-assisted scripting (Python, PowerShell, C++)
+* **Hardware & PC Builds:** Custom PC builds, hardware fault isolation, component swaps, PCIe/peripheral troubleshooting, BIOS/firmware configuration
+* **Windows & Systems:** Deep Windows troubleshooting, OS installation and recovery, driver conflicts, registry/startup diagnostics, virtualization (Hyper-V / VirtualBox)
+* **Security & Diagnostics:** Process and resource monitoring, service/task inspection, learning security fundamentals
 
 ### Featured Labs & Projects
 *(Update these links as you upload your first repositories)*
-- **[windows-process-monitor](https://github.com/YOUR_USERNAME/windows-process-monitor)** — PowerShell/Python utility for inspecting running processes, loaded modules, and startup services.
-- **[home-lab-setup](https://github.com/YOUR_USERNAME/home-lab-setup)** — Documentation and configuration notes from my local Windows Server + Ubuntu troubleshooting lab.
-- **[malware-analysis-notes](https://github.com/YOUR_USERNAME/malware-analysis-notes)** — Beginner static/dynamic analysis write-ups using Ghidra and x64dbg in an isolated VM.
+
+* [windows-home-lab](#) — Notes and setup steps from my local Windows and Windows Server practice lab.
+* [pc-troubleshooting-notes](#) — Hardware and Windows fault-isolation notes from custom builds and repairs.
+* [scripting-and-security-log](#) — Early scripts, prompts, and study notes as I learn diagnostic and security workflows.
 
 ### Reach Me
-- **Email:** [your.email@example.com]
-- **LinkedIn:** [linkedin.com/in/your-profile]
+* **Email:** [your.email@example.com]
+* **LinkedIn:** [linkedin.com/in/your-profile]
