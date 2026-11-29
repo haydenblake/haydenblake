@@ -1,4 +1,4 @@
-# Hi, I'm Hayden Blake WADLEY
+# Hi, I'm Hayden Blake Wadley
 
 Junior IT & Cybersecurity candidate focused on Windows internals, system troubleshooting, and low-level security analysis.
 
